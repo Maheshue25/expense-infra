@@ -1,0 +1,20 @@
+# Ignore local Terraform directories (The culprit for size issues)
+.terraform/
+
+# Ignore state files (They contain sensitive data and change constantly)
+*.tfstate
+*.tfstate.*
+
+# Ignore crash logs
+crash.log
+crash.log.*
+
+# Ignore sensitive variable files (If you use them later)
+*.tfvars
+*.tfvars.json
+
+# Ignore override files
+override.tf
+override.tf.json
+_override.tf
+_override.tf.json
